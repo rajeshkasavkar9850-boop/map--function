@@ -1,0 +1,13 @@
+
+        body{
+            background-color: rgb(248, 245, 242);
+        }
+     
+#postsContainer .card-header h3 {
+   height: 40px;
+   overflow: hidden;
+   white-space: nowrap;
+   text-overflow: ellipsis;
+}
+
+
